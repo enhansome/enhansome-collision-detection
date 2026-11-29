@@ -15,11 +15,11 @@
             "id": 400501136,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T14:36:33Z",
-            "open_issues": 473,
+            "last_commit": "2026-11-29T16:08:23Z",
+            "open_issues": 471,
             "owner": "google-deepmind",
             "repo": "mujoco",
-            "stars": 18561,
+            "stars": 18582,
             "topics": [
               "mujoco",
               "physics",
@@ -44,7 +44,7 @@
             "open_issues": 444,
             "owner": "bulletphysics",
             "repo": "bullet3",
-            "stars": 14914,
+            "stars": 14922,
             "topics": [
               "computer-animation",
               "game-development",
@@ -71,11 +71,11 @@
             "id": 32222044,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-27T07:58:11Z",
+            "last_commit": "2026-11-29T07:18:43Z",
             "open_issues": 11,
             "owner": "erincatto",
             "repo": "box2d",
-            "stars": 10522,
+            "stars": 10521,
             "topics": []
           },
           "first_seen": "2026-08-28T20:49:26.233Z"
@@ -96,7 +96,7 @@
             "open_issues": 30,
             "owner": "RandyGaul",
             "repo": "cute_headers",
-            "stars": 5106,
+            "stars": 5105,
             "topics": [
               "audio",
               "c",
@@ -130,7 +130,7 @@
             "open_issues": 144,
             "owner": "NVIDIA-Omniverse",
             "repo": "PhysX",
-            "stars": 4870,
+            "stars": 4872,
             "topics": []
           },
           "first_seen": "2026-08-28T20:49:26.233Z"
@@ -229,7 +229,7 @@
             "open_issues": 59,
             "owner": "coal-library",
             "repo": "coal",
-            "stars": 671,
+            "stars": 672,
             "topics": []
           },
           "first_seen": "2026-08-28T20:49:26.233Z"
@@ -585,7 +585,7 @@
             "open_issues": 152,
             "owner": "libigl",
             "repo": "libigl",
-            "stars": 5137,
+            "stars": 5136,
             "topics": [
               "geometry-processing"
             ]
@@ -711,7 +711,7 @@
                 "open_issues": 59,
                 "owner": "coal-library",
                 "repo": "coal",
-                "stars": 671,
+                "stars": 672,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:49:26.233Z"
@@ -732,7 +732,7 @@
                 "open_issues": 59,
                 "owner": "coal-library",
                 "repo": "coal",
-                "stars": 671,
+                "stars": 672,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:49:26.233Z"
@@ -760,7 +760,7 @@
                 "open_issues": 59,
                 "owner": "coal-library",
                 "repo": "coal",
-                "stars": 671,
+                "stars": 672,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:49:26.233Z"
@@ -785,7 +785,7 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T15:18:12Z",
-                "open_issues": 727,
+                "open_issues": 729,
                 "owner": "CGAL",
                 "repo": "cgal",
                 "stars": 6147,
@@ -1143,7 +1143,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:29:31.882Z",
+    "last_updated": "2026-11-29T17:44:25.031Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: A curated list of awesome collision detection libraries and resources",
