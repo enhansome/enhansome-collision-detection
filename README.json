@@ -16,10 +16,10 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-12-31T11:57:23Z",
-            "open_issues": 512,
+            "open_issues": 523,
             "owner": "google-deepmind",
             "repo": "mujoco",
-            "stars": 19505,
+            "stars": 19518,
             "topics": [
               "mujoco",
               "physics",
@@ -40,11 +40,11 @@
             "id": 1605598,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-31T23:44:39Z",
-            "open_issues": 1,
+            "last_commit": "2027-01-02T07:18:59Z",
+            "open_issues": 0,
             "owner": "bulletphysics",
             "repo": "bullet4",
-            "stars": 15047,
+            "stars": 15053,
             "topics": [
               "computer-animation",
               "game-development",
@@ -75,7 +75,7 @@
             "open_issues": 12,
             "owner": "erincatto",
             "repo": "box2d",
-            "stars": 10614,
+            "stars": 10619,
             "topics": []
           },
           "first_seen": "2026-08-28T20:49:26.233Z"
@@ -127,10 +127,10 @@
             "language": "C++",
             "license": "BSD-3-Clause",
             "last_commit": "2026-12-29T19:07:01Z",
-            "open_issues": 164,
+            "open_issues": 165,
             "owner": "NVIDIA-Omniverse",
             "repo": "PhysX",
-            "stars": 4920,
+            "stars": 4923,
             "topics": []
           },
           "first_seen": "2026-08-28T20:49:26.233Z"
@@ -147,8 +147,8 @@
             "id": 5875030,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2027-01-01T11:22:17Z",
-            "open_issues": 252,
+            "last_commit": "2027-01-02T14:40:37Z",
+            "open_issues": 253,
             "owner": "flexible-collision-library",
             "repo": "fcl",
             "stars": 1787,
@@ -204,7 +204,7 @@
             "open_issues": 101,
             "owner": "dimforge",
             "repo": "parry",
-            "stars": 910,
+            "stars": 911,
             "topics": [
               "collision-detection",
               "gamedev",
@@ -582,10 +582,10 @@
             "language": "C++",
             "license": "GPL-3.0",
             "last_commit": "2026-12-23T08:34:52Z",
-            "open_issues": 158,
+            "open_issues": 160,
             "owner": "libigl",
             "repo": "libigl",
-            "stars": 5157,
+            "stars": 5159,
             "topics": [
               "geometry-processing"
             ]
@@ -608,7 +608,7 @@
             "open_issues": 40,
             "owner": "SarahWeiii",
             "repo": "CoACD",
-            "stars": 1248,
+            "stars": 1252,
             "topics": [
               "collision",
               "convex",
@@ -633,7 +633,7 @@
             "open_issues": 1,
             "owner": "mlivesu",
             "repo": "cinolib",
-            "stars": 1123,
+            "stars": 1124,
             "topics": [
               "computer-graphics",
               "geodesic",
@@ -785,10 +785,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2027-01-01T16:46:11Z",
-                "open_issues": 693,
+                "open_issues": 696,
                 "owner": "CGAL",
                 "repo": "cgal",
-                "stars": 6185,
+                "stars": 6190,
                 "topics": [
                   "algorithms",
                   "arrange",
@@ -855,7 +855,7 @@
                 "open_issues": 40,
                 "owner": "SarahWeiii",
                 "repo": "CoACD",
-                "stars": 1248,
+                "stars": 1252,
                 "topics": [
                   "collision",
                   "convex",
@@ -985,8 +985,8 @@
                 "id": 5875030,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2027-01-01T11:22:17Z",
-                "open_issues": 252,
+                "last_commit": "2027-01-02T14:40:37Z",
+                "open_issues": 253,
                 "owner": "flexible-collision-library",
                 "repo": "fcl",
                 "stars": 1787,
@@ -1143,7 +1143,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T17:27:04.556Z",
+    "last_updated": "2027-01-02T16:17:26.507Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: A curated list of awesome collision detection libraries and resources",
